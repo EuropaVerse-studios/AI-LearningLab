@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+venv/
+
+# Downloaded datasets (MNIST etc.)
+dati/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Tools / caches
+.freebuff/
+NVIDIA Corporation/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
