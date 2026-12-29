@@ -1,4 +1,4 @@
-# AI-Lab
+# AI-LearningLab
 
 This repository collects my experiments on Artificial Intelligence and related topics. I use it to learn by building small projects, testing ideas, and writing down what I find.
 
